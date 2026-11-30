@@ -591,11 +591,12 @@ table.border-table {
 @import "./assets/sass/layout/dark-theme";
 
 // ---------------------------------------------------------------------------
-// Crystal Report selection menu (GRN / Job Master / PO PR Tracking)
+// Shared split-button action menus (Crystal Report selection and Approvals)
 // Reuses the PrimeNG split-button menu and the dark-theme tokens. The overlay
-// is appended to <body> so the ERP shell/toolbar cannot clip it.
+// is appended to <body> so the ERP shell/table wrapper cannot clip it.
 // ---------------------------------------------------------------------------
-body .crystal-report-split.ui-splitbutton {
+body .crystal-report-split.ui-splitbutton,
+body .approval-action-split.ui-splitbutton {
   display: inline-flex;
   align-items: stretch;
   vertical-align: middle;
@@ -611,7 +612,8 @@ body .crystal-report-split.ui-splitbutton {
   }
 }
 
-body .crystal-report-menu.ui-menu {
+body .crystal-report-menu.ui-menu,
+body .approval-action-menu.ui-menu {
   box-sizing: border-box;
   width: max-content;
   min-width: 12.5em;
